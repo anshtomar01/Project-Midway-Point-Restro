@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDWAY POINT RESTRO | Beverages</title>
+    
+    <style>
+        /* Shared Styles for all pages (Black, Gold, Responsive) */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background:linear-gradient(135deg, #000000, #1a1a1a);
+            color:white;
+            min-height: 100vh;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: linear-gradient(90deg, #000, #111);
+            color: gold;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 38px;
+            font-weight: bold;
+            text-shadow: 0 0 10px gold, 0 0 20px gold;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 10px 0;
+            flex-wrap: wrap; 
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d4af37;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: gold;
+            text-shadow: 0 0 10px gold;
+        }
+
+        nav a.active::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: gold;
+            left: 0;
+            bottom: 0;
+            border-radius: 2px;
+        }
+
+        /* Menu Styling */
+        .menu-grid {
+            display: grid;
+            /* Adaptive grid: 2 columns on desktop, 1 on mobile */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        @media (min-width: 900px) {
+            /* Force 3 columns on larger screens */
+            .menu-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .card {
+            background: #1f1f1f;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(255, 215, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+        
+        .card-content h3 {
+            font-size: 24px;
+            color: gold;
+            margin-bottom: 10px;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+        }
+
+        .card-content p.description {
+            font-size: 16px;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+        
+        .section-header {
+            max-width: 1200px;
+            margin: 40px auto 20px auto;
+            text-align: center;
+            padding: 10px 20px;
+            border-bottom: 1px dashed #d4af37;
+            border-top: 1px dashed #d4af37;
+        }
+        
+        .section-header h2 {
+            font-size: 32px;
+            color: gold;
+            text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+        }
+
+        .card-content p.price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #65f575; /* Vibrant green for price */
+            text-align: right;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 30px;
+            }
+            nav {
+                gap: 15px;
+            }
+            .menu-grid {
+                padding: 20px;
+            }
+            .card {
+                min-width: 100%;
+            }
+            .section-header h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Refreshing Beverages</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="starters.html">Starters</a>
+            <a href="main.html">Main Course</a>
+            <a href="beverages.html" class="active">Beverages</a>
+            <a href="desserts.html">Desserts</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    
+    <!-- CLASSIC INDIAN DRINKS -->
+    <div class="section-header">
+        <h2>Traditional Thirst Quenchers</h2>
+    </div>
+
+    <div class="menu-grid">
+        <!-- 1. Fresh Lime Soda -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdeq_qps9RPo9qKXHRAXH5iQKSQtJO49c7qQ&s" alt="Fresh Lime Soda" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Lime+Soda';">
+            <div class="card-content">
+                <h3>Fresh Lime Soda (Sweet/Salted)</h3>
+                <p class="description">Classic Indian refresher with fresh lime, mint, and a choice of sugar or salt/spices.</p>
+                <p class="price">₹150</p>
+            </div>
+        </div>
+        
+        <!-- 2. Masala Chai -->
+        <div class="card">
+            <img src="https://cdn.shopify.com/s/files/1/0758/6929/0779/files/Masala_Tea_-_Annams_Recipes_Shop_2_480x480.jpg?v=1732347934" alt="Masala Chai" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Masala+Chai';">
+            <div class="card-content">
+                <h3>Authentic Masala Chai</h3>
+                <p class="description">Brewed black tea infused with aromatic Indian spices like cardamom, ginger, and cloves.</p>
+                <p class="price">₹120</p>
+            </div>
+        </div>
+        
+        <!-- 3. Mango Lassi -->
+        <div class="card">
+            <img src="https://lentillovingfamily.com/wp-content/uploads/2025/05/mango-lassi-2.jpg" alt="Mango Lassi" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Mango+Lassi';">
+            <div class="card-content">
+                <h3>Premium Mango Lassi</h3>
+                <p class="description">A thick, creamy blend of fresh yogurt, sweet ripe mango pulp, and a touch of saffron.</p>
+                <p class="price">₹210</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- FANCY MOCKTAILS & JUICES -->
+    <div class="section-header">
+        <h2>Signature Mocktails & Juices</h2>
+    </div>
+
+    <div class="menu-grid">
+        <!-- 4. Virgin Mojito -->
+        <div class="card">
+            <img src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2021/07/virgin-mojito.jpeg" alt="Virgin Mojito" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Virgin+Mojito';">
+            <div class="card-content">
+                <h3>Midway Virgin Mojito</h3>
+                <p class="description">A sparkling mix of lime wedges, fresh mint leaves, simple syrup, and soda water.</p>
+                <p class="price">₹190</p>
+            </div>
+        </div>
+        
+        <!-- 5. Guava Delight -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBconIL20f_XNspQJuESWXlhiK41CNckStKQ&s" alt="Guava Delight" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Guava+Delight';">
+            <div class="card-content">
+                <h3>Spicy Guava Delight</h3>
+                <p class="description">Fresh guava juice with a dash of red chili powder and black salt for a spicy kick.</p>
+                <p class="price">₹180</p>
+            </div>
+        </div>
+        
+        <!-- 6. Assorted Fruit Juice -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf0t9u9zo6Pd7ed0gWQkabbWdSdvdX_VRUkw&s" alt="Fresh Fruit Juice" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Fruit+Juice';">
+            <div class="card-content">
+                <h3>Freshly Squeezed Juice</h3>
+                <p class="description">Seasonal selection of fresh fruit juices (Orange, Watermelon, Pineapple). No added sugar.</p>
+                <p class="price">₹200</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p style="text-align: center; color: #d4af37; padding: 20px; border-top: 2px solid #d4af37; margin-top: 40px; background: #000; font-size: 16px;">
+            © 2025 MIDWAY POINT RESTRO | Luxury Dining Experience
+        </p>
+    </footer>
+</body>
+</html>

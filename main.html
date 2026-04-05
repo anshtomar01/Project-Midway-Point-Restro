@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDWAY POINT RESTRO | Main Course</title>
+    
+    <style>
+        /* General Setup and Theme - Duplicated from Starters for consistency */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background:linear-gradient(135deg, #000000, #1a1a1a);
+            color:white;
+            min-height: 100vh;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: linear-gradient(90deg, #000, #111);
+            color: gold;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 38px;
+            font-weight: bold;
+            text-shadow: 0 0 10px gold, 0 0 20px gold;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d4af37;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: gold;
+            text-shadow: 0 0 10px gold;
+        }
+
+        nav a.active::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: gold;
+            left: 0;
+            bottom: 0;
+            border-radius: 2px;
+        }
+
+        /* Menu Styling */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #1f1f1f;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(255, 215, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+        
+        .card-content h3 {
+            font-size: 24px;
+            color: gold;
+            margin-bottom: 10px;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+        }
+
+        .card-content p.description {
+            font-size: 16px;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        .card-content p.price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #65f575; /* Using a vibrant green for price */
+            text-align: right;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 30px;
+            }
+            nav {
+                gap: 15px;
+            }
+            .menu-grid {
+                padding: 20px;
+            }
+            .card {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Indian Gourmet Main Courses</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="starters.html">Starters</a>
+            <a href="main.html" class="active">Main Course</a>
+            <a href="beverages.html">Beverages</a>
+            <a href="desserts.html">Desserts</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="menu-grid">
+        <!-- 1. Butter Chicken -->
+        <div class="card">
+            <img src="https://masalaandchai.com/wp-content/uploads/2022/03/Butter-Chicken.jpg" alt="Classic Butter Chicken" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Butter+Chicken';">
+            <div class="card-content">
+                <h3>Butter Chicken</h3>
+                <p class="description">Tandoori chicken simmered in a rich tomato, butter, and cashew cream gravy.</p>
+                <p class="price">₹450</p>
+            </div>
+        </div>
+        
+        <!-- 2. Palak Paneer -->
+        <div class="card">h
+            <img src="https://healthynibblesandbits.com/wp-content/uploads/2020/01/Saag-Paneer-FF.jpg" alt="Spinach and Cottage Cheese" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Palak+Paneer';">
+            <div class="card-content">
+                <h3>Palak Paneer</h3>
+                <p class="description">Fresh cubes of paneer cooked in a smooth, creamy spinach puree seasoned with garlic.</p>
+                <p class="price">₹320</p>
+            </div>
+        </div>
+        
+        <!-- 3. Dal Tadka -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4kLMn_YJz4DEPNat_gUTF_QWOxqKiIRWMQw&s" alt="Dal Tadka" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Rogan+Josh';">
+            <div class="card-content">
+                <h3>dal tadka</h3>
+                <p class="description">DESI DAAL WITH A SPECIAL TADKA.</p>
+                <p class="price">₹250</p>
+            </div>
+        </div>
+        
+        <!-- 4. Dal Makhani -->
+        <div class="card">
+            <img src="https://www.sharmispassions.com/wp-content/uploads/2012/05/dal-makhani7-500x500.jpg" alt="Black Lentils with Cream" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Dal+Makhani';">
+            <div class="card-content">
+                <h3>Dal Makhani</h3>
+                <p class="description">Black lentils simmered overnight on a slow flame, enriched with butter and cream.</p>
+                <p class="price">₹290</p>
+            </div>
+        </div>
+        
+        <!-- 5. Chicken Tikka Masala -->
+        <div class="card">
+            <img src="https://dantoombs.com/wp-content/uploads/2025/06/Chicken-tikka-masala-720x720.jpg" alt="Chicken Tikka Curry" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Chicken+Tikka+Masala';">
+            <div class="card-content">
+                <h3>Chicken Tikka Masala</h3>
+                <p class="description">Grilled chicken tikka pieces immersed in a creamy, mildly spiced tomato sauce.</p>
+                <p class="price">₹420</p>
+            </div>
+        </div>
+        
+        <!-- 6. Malai Kofta -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOs2xAGusuDtVQI6ju8_ZwTQpLttSZLipYNg&s" alt="Cottage Cheese Dumplings" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Malai+Kofta';">
+            <div class="card-content">
+                <h3>Malai Kofta</h3>
+                <p class="description">Fried paneer and vegetable dumplings served in a rich, mild, and creamy cashew gravy.</p>
+                <p class="price">₹340</p>
+            </div>
+        </div>
+
+        <!-- 7. Fish Curry (Goan Style) -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnLV_Dq4nc6uUZ0RD9IPp96gGGv7JAKDj47A&s" alt="Goan Fish Curry" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Goan+Fish+Curry';">
+            <div class="card-content">
+                <h3>Fish Curry (Goan Style)</h3>
+                <p class="description">Tangy and spicy fish fillets cooked in a coconut milk-based curry with authentic Goan spices.</p>
+                <p class="price">₹520</p>
+            </div>
+        </div>
+        
+        <!-- 8. Vegetable Korma -->
+        <div class="card">
+            <img src="https://static01.nyt.com/images/2023/04/12/multimedia/ZS-vegetable-korma-hblf/ZS-vegetable-korma-hblf-mediumSquareAt3X.jpg" alt="Mixed Vegetable Korma" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Vegetable+Korma';">
+            <div class="card-content">
+                <h3>Navratan Korma</h3>
+                <p class="description">Nine types of vegetables and fruits cooked in a creamy, sweet, and mild Mughlai gravy.</p>
+                <p class="price">₹310</p>
+            </div>
+        </div>
+        
+        <!-- 9.Kadhai Paneer -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScVAKa5Hd4RaGtsmBVshz3hO4hdZ1A5ZSx_w&s" alt="Kadhai Paneer" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Prawn+Vindaloo';">
+            <div class="card-content">
+                <h3>Prawn Vindaloo</h3>
+                <p class="description">A fiery Goan preparation. Prawns cooked in a sharp and spicy vinegar and garlic-based sauce.</p>
+                <p class="price">₹280</p>
+            </div>
+        </div>
+        
+        <!-- 10. Baingan Bharta -->
+        <div class="card">
+            <img src="https://sinfullyspicy.com/wp-content/uploads/2024/07/1200-by-1200-images-3.jpg" alt="Smoked Eggplant Curry" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Baingan+Bharta';">
+            <div class="card-content">
+                <h3>Baingan Bharta</h3>
+                <p class="description">Smoky flavored mashed eggplant cooked with peas, tomatoes, and traditional North Indian spices.</p>
+                <p class="price">₹280</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer (Matching Main Page) -->
+    <footer>
+        <p style="text-align: center; color: #d4af37; padding: 20px; border-top: 2px solid #d4af37; margin-top: 40px; background: #000; font-size: 16px;">
+            © 2025 MIDWAY POINT RESTRO | Luxury Dining Experience
+        </p>
+    </footer>
+</body>
+</html>

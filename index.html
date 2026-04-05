@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDWAY POINT RESTRO</title>
+
+    <style>
+        *{ margin:0; padding:0; box-sizing:border-box; }
+
+        body {
+            font-family: 'Georgia', serif;
+            background:linear-gradient(135deg, #000000, #1a1a1a);
+            color:white;
+            animation:fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn{
+            from{ opacity:0; }
+            to{ opacity:1; }
+        }
+
+        header {
+            background: linear-gradient(90deg, #000, #111);
+            color: gold;
+            padding: 25px;
+            text-align: center;
+            font-size: 45px;
+            font-weight: bold;
+            text-shadow: 0 0 10px gold, 0 0 25px gold;
+            animation: glowHeader 3s infinite alternate;
+        }
+
+        @keyframes glowHeader {
+            from { text-shadow: 0 0 10px gold; }
+            to { text-shadow: 0 0 25px gold, 0 0 40px gold; }
+        }
+
+        @keyframes slideDown{
+            from{transform:translateY(-120px); opacity:0;}
+            to{transform:translateY(0); opacity:1;}
+        }
+
+        nav {
+            display:flex;
+            justify-content:center;
+            gap:35px;
+            background:rgba(0,0,0,0.7);
+            padding:18px;
+            position:sticky;
+            top:0;
+            backdrop-filter:blur(8px);
+            border-bottom:2px solid rgba(212,175,55,0.5);
+            animation:fadeIn 2s ease;
+        }
+
+        nav a {
+            text-decoration:none;
+            color:#d4af37;
+            font-size:22px;
+            font-weight:bold;
+            transition:0.4s;
+            position:relative;
+        }
+
+        nav a:hover {
+            color: gold;
+            text-shadow: 0 0 10px gold, 0 0 20px gold;
+        }
+
+        nav a::after{
+            content:"";
+            position:absolute;
+            width:0;
+            height:3px;
+            background:#d4af37;
+            left:0;
+            bottom:-5px;
+            transition:0.4s;
+            border-radius:5px;
+        }
+
+        nav a:hover::after{
+            width:100%;
+        }
+
+        .hero {
+            width: 100%;
+            height: 420px;
+            background: url('https://images.unsplash.com/photo-1551218808-94e220e084d2') center/cover no-repeat;
+            border-bottom: 5px solid gold;
+            position: relative;
+            overflow: hidden;
+        }
+
+        
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(120deg,rgba(255,215,0,0.6));
+            animation: shine 4s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -100%; }
+            100% { left: 120%; }
+        }
+
+        @keyframes zoomHero{
+            from{ transform:scale(1.2); }
+            to{ transform:scale(1); }
+        }
+
+    
+        footer {
+            background:black;
+            color:#d4af37;
+            text-align:center;
+            padding:20px;
+            margin-top:20px;
+            font-size:20px;
+            border-top:2px solid #d4af37;
+            text-shadow:0 0 10px rgba(212,175,55,0.6);
+            animation:fadeIn 3s ease;
+        }
+            .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+        .img-box {
+            width: 300px;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 15px;
+            border: 3px solid gold;
+            box-shadow: 0 0 20px rgba(255,215,0,0.5);
+            transition: 0.4s;
+        }
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+        .img-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px gold;
+        }
+        .img-box:hover img {
+            transform: scale(1.1);
+        }
+</style>
+</head>
+<body>
+    <header>MIDWAY POINT RESTRO</header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="starters.html">Starters</a>
+        <a href="main.html">Main Course</a>
+        <a href="beverages.html">Beverages</a>
+        <a href="desserts.html">Desserts</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="hero"></div>
+
+    <section class="gallery">
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e" alt="luxury dish"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e" alt="dessert"></div>
+    </section>
+
+    <footer>© 2025 MIDWAY POINT RESTRO | Luxury Dining Experience</footer>
+</body>
+</html>

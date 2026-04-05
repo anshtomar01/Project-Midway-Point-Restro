@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDWAY POINT RESTRO | Starters Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Georgia:wght@400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Styles: Black and Gold Theme */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header and Title */
+        header {
+            background: #000;
+            padding: 20px 0 40px; /* Increased padding bottom */
+            text-align: center;
+            border-bottom: 3px solid gold;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 44px;
+            font-weight: 700;
+            color: gold;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+            margin-bottom: 5px;
+        }
+        
+        .sub-header {
+            color: #d4af37;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        /* Menu Grid */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 20px 0;
+        }
+        
+        /* Menu Card */
+        .card {
+            background: #1f1f1f;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 2px solid #333;
+        }
+        
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-content h3 {
+            font-size: 22px;
+            color: gold;
+            margin-bottom: 5px;
+        }
+        
+        .card-content p.price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #70e0a5; /* Soft Green/Mint color for price */
+            text-align: right;
+            margin-top: 10px;
+        }
+
+        /* Back Button Style */
+        .back-link {
+            display: inline-block;
+            text-align: center;
+            margin: 30px auto 50px;
+            padding: 12px 25px;
+            background-color: #d4af37; /* Muted Gold background */
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+        }
+
+        .back-link:hover {
+            background-color: gold;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(255, 215, 0, 0.4);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 36px;
+            }
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MIDWAY POINT RESTRO</h1>
+        <p class="sub-header">— Starters Menu —</p>
+    </header>
+
+    <!-- Tabs/Buttons removed as only Starters are displayed -->
+    
+    <div class="container">
+        <div id="menu-grid" class="menu-grid">
+            <!-- Starters Menu Cards will be rendered here by JavaScript -->
+        </div>
+        
+        <!-- Back Button Added -->
+        <div style="text-align: center;">
+            <a href="index.html" class="back-link">← Back to Main Menu</a>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p style="text-align: center; color: #d4af37; padding: 20px; border-top: 2px solid #222; margin-top: 40px; background: #000; font-size: 16px;">
+            © 2025 Mid Way Restro | Experience Luxury Dining
+        </p>
+    </footer>
+
+    <script>
+        // Data Structure for Starters only
+        const menuData = [
+            { name: "Tomato Soup", price: "₹80", img: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/11/tomato-soup.webp" },
+            { name: "Spring Roll", price: "₹120", img: "https://www.cubesnjuliennes.com/wp-content/uploads/2021/01/Spring-Roll-Recipe.jpg" },
+            { name: "Paneer Tikka", price: "₹180", img: "https://spicecravings.com/wp-content/uploads/2020/10/Paneer-Tikka-Featured-1.jpg" },
+            { name: "Crispy Chili Potato", price: "₹150", img: "https://rakskitchen.net/wp-content/uploads/2022/07/honey-chilli.jpg" },
+            { name: "Chicken Kebab Skewers", price: "₹220", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSIFUGFcnQQ8-RXUouUsCvviAyzihvEq-vgA&s" },
+            { name: "Mushroom Salt & Pepper", price: "₹160", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRAy1A2ranOzWCwSi5FNw3TdyWjNLFYsC7aA&s" }
+        ];
+
+        const menuGrid = document.getElementById('menu-grid');
+
+        // Function to create an individual menu card HTML
+        function createCard(item) {
+            // Fallback image URL
+            const fallbackImg = `https://placehold.co/300x180/111111/d4af37?text=${item.name.replace(/\s/g, '+')}`;
+            
+            return `
+                <div class="card">
+                    <img src="${item.img}" 
+                         alt="${item.name}" 
+                         onerror="this.onerror=null;this.src='${fallbackImg}';">
+                    <div class="card-content">
+                        <h3>${item.name}</h3>
+                        <p class="price">${item.price}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Function to render the menu
+        function renderMenu(items) {
+            menuGrid.innerHTML = ''; // Clear existing content
+            items.forEach(item => {
+                menuGrid.innerHTML += createCard(item);
+            });
+        }
+
+        // Initialize the page by showing Starters
+        document.addEventListener('DOMContentLoaded', () => {
+            renderMenu(menuData);
+        });
+
+    </script>
+
+</body>
+</html>

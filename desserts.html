@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDWAY POINT RESTRO | Desserts</title>
+    
+    <style>
+        /* Shared Styles for all pages (Black, Gold, Responsive) */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background:linear-gradient(135deg, #000000, #1a1a1a);
+            color:white;
+            min-height: 100vh;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: linear-gradient(90deg, #000, #111);
+            color: gold;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 38px;
+            font-weight: bold;
+            text-shadow: 0 0 10px gold, 0 0 20px gold;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 10px 0;
+            flex-wrap: wrap; 
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d4af37;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: gold;
+            text-shadow: 0 0 10px gold;
+        }
+
+        nav a.active::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: gold;
+            left: 0;
+            bottom: 0;
+            border-radius: 2px;
+        }
+
+        /* Menu Styling */
+        .menu-grid {
+            display: grid;
+            /* Adaptive grid: 2 columns on desktop, 1 on mobile */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        @media (min-width: 900px) {
+            /* Force 3 columns on larger screens */
+            .menu-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .card {
+            background: #1f1f1f;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(255, 215, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+        
+        .card-content h3 {
+            font-size: 24px;
+            color: gold;
+            margin-bottom: 10px;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+        }
+
+        .card-content p.description {
+            font-size: 16px;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+        
+        .section-header {
+            max-width: 1200px;
+            margin: 40px auto 20px auto;
+            text-align: center;
+            padding: 10px 20px;
+            border-bottom: 1px dashed #d4af37;
+            border-top: 1px dashed #d4af37;
+        }
+        
+        .section-header h2 {
+            font-size: 32px;
+            color: gold;
+            text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+        }
+
+        .card-content p.price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #65f575; /* Vibrant green for price */
+            text-align: right;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 30px;
+            }
+            nav {
+                gap: 15px;
+            }
+            .menu-grid {
+                padding: 20px;
+            }
+            .card {
+                min-width: 100%;
+            }
+            .section-header h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sweet Endings: Dessert Menu</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="starters.html">Starters</a>
+            <a href="main.html">Main Course</a>
+            <a href="beverages.html">Beverages</a>
+            <a href="desserts.html" class="active">Desserts</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    
+    <!-- INDIAN CLASSICS -->
+    <div class="section-header">
+        <h2>Traditional Indian Desserts</h2>
+    </div>
+
+    <div class="menu-grid">
+        <!-- 1. Gulab Jamun -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSaNoqJ-FsRZ35KdTV4EZIdWAgP8N5GZorsQ&s" alt="Gulab Jamun" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Gulab+Jamun';">
+            <div class="card-content">
+                <h3>Gulab Jamun (3 Pcs)</h3>
+                <p class="description">Deep-fried milk solids balls soaked in a fragrant rose and cardamom syrup. Served warm.</p>
+                <p class="price">₹180</p>
+            </div>
+        </div>
+        
+        <!-- 2. Gajar ka Halwa -->
+        <div class="card">
+            <img src="https://www.whiskaffair.com/wp-content/uploads/2019/05/Gajar-Ka-Halwa-2-3.jpg" alt="Gajar ka Halwa" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Gajar+ka+Halwa';">
+            <div class="card-content">
+                <h3>Gajar ka Halwa</h3>
+                <p class="description">Slow-cooked carrot pudding with ghee, milk, sugar, and dry fruits. Rich and comforting.</p>
+                <p class="price">₹220</p>
+            </div>
+        </div>
+        
+        <!-- 3. Ras Malai -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQKRN8_L8bzbrsJNA3ksQpgMMD8ynTG6aUnQ&s" alt="Ras Malai" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Ras+Malai';">
+            <div class="card-content">
+                <h3>Ras Malai (2 Pcs)</h3>
+                <p class="description">Soft cheese patties immersed in chilled, sweetened, and saffron-infused milk.</p>
+                <p class="price">₹240</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- CONTEMPORARY TREATS -->
+    <div class="section-header">
+        <h2>Modern Delights</h2>
+    </div>
+
+    <div class="menu-grid">
+        <!-- 4. Kulfi Falooda -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzJ5S-iBakNnwA0M1OGI466brSFe8qZTSB_Q&s" alt="Kulfi Falooda" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Kulfi+Falooda';">
+            <div class="card-content">
+                <h3>Pistachio Kulfi Falooda</h3>
+                <p class="description">Rich pistachio kulfi served with vermicelli, rose syrup, and sweet basil seeds.</p>
+                <p class="price">₹280</p>
+            </div>
+        </div>
+        
+        <!-- 5. Chocolate Lava Cake -->
+        <div class="card">
+            <img src="https://c.ndtvimg.com/2020-01/ko06bsh8_lava-cake_625x300_22_January_20.jpg" alt="Chocolate Lava Cake" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Lava+Cake';">
+            <div class="card-content">
+                <h3>Dark Chocolate Lava Cake</h3>
+                <p class="description">Warm chocolate cake with a molten center, served with vanilla bean ice cream.</p>
+                <p class="price">₹310</p>
+            </div>
+        </div>
+        
+        <!-- 6. Assorted Ice Cream -->
+        <div class="card">
+            <img src="https://thumbs.dreamstime.com/b/assortment-fruity-ice-cream-sundae-desserts-made-artisanal-italian-gelato-garnished-fresh-strawberries-90239637.jpg" alt="Assorted Ice Cream" onerror="this.onerror=null;this.src='https://placehold.co/600x400/222222/d4af37?text=Ice+Cream';">
+            <div class="card-content">
+                <h3>Trio of Gourmet Ice Creams</h3>
+                <p class="description">A selection of three signature scoops: Saffron, Paan, and Salted Caramel.</p>
+                <p class="price">₹260</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p style="text-align: center; color: #d4af37; padding: 20px; border-top: 2px solid #d4af37; margin-top: 40px; background: #000; font-size: 16px;">
+            © 2025 MIDWAY POINT RESTRO | Luxury Dining Experience
+        </p>
+    </footer>
+</body>
+</html>
